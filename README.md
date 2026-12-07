@@ -6,7 +6,7 @@
 
 I’m a computer science undergraduate building document Q&A systems, tool-using agents, and Python APIs. I’m exploring how to make agent workflows easier to test, inspect, and recover when integrations change.
 
-[Featured projects](#featured-projects) · [Portfolio roadmap](#portfolio-roadmap) · [Skills](#skills) · [GitHub activity](#github-activity) · [LinkedIn](https://www.linkedin.com/in/bhargav-nama-243273322/)
+[Featured projects](#user-content-featured-projects) · [Portfolio roadmap](#user-content-portfolio-roadmap) · [Skills](#user-content-skills) · [GitHub activity](#user-content-github-activity) · [LinkedIn](https://www.linkedin.com/in/bhargav-nama-243273322/)
 
 ## Featured projects
 
